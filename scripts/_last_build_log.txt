@@ -1,0 +1,75 @@
+========================================================================
+BUILD STARTED
+Target: /obj/CELLLAB_BASE_MESH_V1
+========================================================================
+Existing node found at /obj/CELLLAB_BASE_MESH_V1 - deleting for clean rebuild.
+  [OK] /obj/CELLLAB_BASE_MESH_V1/BASE_ICOSAHEDRON.type set to index 3 -> 'Icosahedron'   (solid type should be Icosahedron)
+  [OK] /obj/CELLLAB_BASE_MESH_V1/TRIANGULAR_SUBDIVIDE/SUBDIVIDE_PASS_01.class = 'detail'   (run over Detail (Only Once))
+  [OK] /obj/CELLLAB_BASE_MESH_V1/TRIANGULAR_SUBDIVIDE/SUBDIVIDE_PASS_02.class = 'detail'   (run over Detail (Only Once))
+  [OK] /obj/CELLLAB_BASE_MESH_V1/TRIANGULAR_SUBDIVIDE/SUBDIVIDE_PASS_03.class = 'detail'   (run over Detail (Only Once))
+  [OK] /obj/CELLLAB_BASE_MESH_V1/COMPUTE_NORMALS.type set to index 0 -> 'Points'   (write N as a point attribute, not vertex)
+  [OK] /obj/CELLLAB_BASE_MESH_V1/VALIDATE_BASE_MESH.class = 'detail'   (run over Detail (Only Once))
+  [NOTE] subdivision_level=3 was baked into TRIANGULAR_SUBDIVIDE at build time (3 pass nodes), and relax_iterations=10 was baked into TANGENTIAL_RELAX at build time (10 pass pairs). Editing either on /obj/CELLLAB_BASE_MESH_V1/OUT_BASE_MESH afterward is documentation only until this module becomes an HDA. cell_radius and relax_strength ARE live - edit + recook to update without rebuilding.
+------------------------------------------------------------------------
+CREATED NODES (33):
+  /obj/CELLLAB_BASE_MESH_V1
+  /obj/CELLLAB_BASE_MESH_V1/BASE_ICOSAHEDRON
+  /obj/CELLLAB_BASE_MESH_V1/TRIANGULAR_SUBDIVIDE
+  /obj/CELLLAB_BASE_MESH_V1/TRIANGULAR_SUBDIVIDE/SUBDIVIDE_PASS_01
+  /obj/CELLLAB_BASE_MESH_V1/TRIANGULAR_SUBDIVIDE/SUBDIVIDE_PASS_02
+  /obj/CELLLAB_BASE_MESH_V1/TRIANGULAR_SUBDIVIDE/SUBDIVIDE_PASS_03
+  /obj/CELLLAB_BASE_MESH_V1/PROJECT_TO_RADIUS
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/TANGENTIAL_RELAX_PASS_01
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/REPROJECT_PASS_01
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/TANGENTIAL_RELAX_PASS_02
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/REPROJECT_PASS_02
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/TANGENTIAL_RELAX_PASS_03
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/REPROJECT_PASS_03
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/TANGENTIAL_RELAX_PASS_04
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/REPROJECT_PASS_04
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/TANGENTIAL_RELAX_PASS_05
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/REPROJECT_PASS_05
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/TANGENTIAL_RELAX_PASS_06
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/REPROJECT_PASS_06
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/TANGENTIAL_RELAX_PASS_07
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/REPROJECT_PASS_07
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/TANGENTIAL_RELAX_PASS_08
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/REPROJECT_PASS_08
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/TANGENTIAL_RELAX_PASS_09
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/REPROJECT_PASS_09
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/TANGENTIAL_RELAX_PASS_10
+  /obj/CELLLAB_BASE_MESH_V1/TANGENTIAL_RELAX/REPROJECT_PASS_10
+  /obj/CELLLAB_BASE_MESH_V1/PROJECT_TO_RADIUS_FINAL
+  /obj/CELLLAB_BASE_MESH_V1/COMPUTE_NORMALS
+  /obj/CELLLAB_BASE_MESH_V1/CREATE_REST_ATTRIBUTES
+  /obj/CELLLAB_BASE_MESH_V1/VALIDATE_BASE_MESH
+  /obj/CELLLAB_BASE_MESH_V1/OUT_BASE_MESH
+------------------------------------------------------------------------
+NODE ERRORS AND WARNINGS
+  No node errors or warnings reported.
+------------------------------------------------------------------------
+VALIDATE_BASE_MESH REPORT
+  [PASS] All primitives are triangles - non-triangle prims: 0
+  [PASS] No boundary edges - boundary edges: 0
+  [PASS] No non-manifold edges - non-manifold edges: 0
+  [PASS] Every edge belongs to exactly two primitives - derived from boundary + non-manifold edge counts
+  [PASS] Euler characteristic V - E + F == 2 - V=642 E=1920 F=1280 -> chi=2
+  [PASS] Outward-facing normals - inward-facing points: 0
+  [PASS] Radius error within tolerance (0.0001) - max err: 0.00000012  mean err: 0.00000001
+  [PASS] No duplicate points - duplicate point groups: 0
+  [PASS] Point count matches 10*4^level+2 - actual: 642  expected: 642
+
+  Edge length stats:
+    min  = 0.108744
+    max  = 0.158913
+    mean = 0.149927
+    CV   = 0.071271
+  [OK] edge length CV within warning threshold (0.15).
+
+  OVERALL VALIDATION: PASSED
+------------------------------------------------------------------------
+BUILD COMPLETE
+CREATED NODE: /obj/CELLLAB_BASE_MESH_V1
+OUTPUT NODE: /obj/CELLLAB_BASE_MESH_V1/OUT_BASE_MESH
+========================================================================
